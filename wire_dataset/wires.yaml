@@ -1,0 +1,9 @@
+path: /home/ananth/nero_ws/wire_dataset
+train: images/train
+val: images/val
+
+names:
+  0: red_wire
+  1: blue_cable
+  2: green_wire
+  3: orange_wire

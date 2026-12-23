@@ -1,0 +1,40 @@
+moveit_servo:
+  use_gazebo: false
+
+  # Input scaling
+  command_in_type: "speed_units"   # use "unitless" for gamepad (-1..1)
+  scale:
+    linear: 0.25                   # m/s
+    rotational: 0.5                # rad/s
+    joint: 0.5                     # rad/s
+
+  # Output to ros2_control
+  publish_period: 0.02             # 50 Hz
+  command_out_type: trajectory_msgs/JointTrajectory
+  command_out_topic: /arm_controller/joint_trajectory
+  publish_joint_positions: true
+  publish_joint_velocities: true
+  publish_joint_accelerations: false
+
+  # Smoothing & timeout
+  smoothing_filter_plugin_name: "online_signal_smoothing::ButterworthFilterPlugin"
+  incoming_command_timeout: 0.1
+
+  # MoveIt frames & group
+  move_group_name: arm
+  planning_frame: base_link
+  ee_frame_name: grasp_frame
+  robot_link_command_frame: base_link
+
+  # Safety
+  lower_singularity_threshold: 17.0
+  hard_stop_singularity_threshold: 30.0
+  joint_limit_margin: 0.1
+  check_collisions: false
+  collision_check_rate: 10.0
+
+  # Input & state topics
+  cartesian_command_in_topic: ~/delta_twist_cmds
+  joint_command_in_topic: ~/delta_joint_cmds
+  joint_topic: /joint_states
+  status_topic: ~/status

@@ -1,0 +1,10 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: agilex_nero_mujoco
+    relative_path: urdf/nero.urdf
+  srdf:
+    relative_path: config/nero.srdf
+  package_settings:
+    author_name: Ananth Pai
+    author_email: ed24b006@smail.iitm.ac.in
+    generated_timestamp: 1797491814
