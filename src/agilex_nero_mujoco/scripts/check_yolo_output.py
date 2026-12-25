@@ -21,7 +21,7 @@ from skimage.morphology import skeletonize
 XML_PATH = os.path.expanduser(
     "~/nero_ws/src/agilex_nero_mujoco/models/nero/scene.xml"
 )
-MODEL_PATH = os.path.expanduser("~/nero_ws/best.pt")  # path to downloaded best.pt
+MODEL_PATH = os.path.expanduser("~/nero_ws/best_openvino_model")
 CAMERA_NAME = "d405"
 
 IMG_W, IMG_H = 640, 480
@@ -65,7 +65,7 @@ def main():
     mujoco.mj_forward(model, data)
 
     print(f"Loading YOLO model from {MODEL_PATH}...")
-    yolo = YOLO(MODEL_PATH)
+    yolo = YOLO(MODEL_PATH, task="segment")
 
     renderer = mujoco.Renderer(model, height=IMG_H, width=IMG_W)
 

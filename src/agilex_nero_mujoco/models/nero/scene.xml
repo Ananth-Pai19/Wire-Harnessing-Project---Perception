@@ -24,12 +24,12 @@
     <light pos="0 0 1.5" dir="0 0 -1" directional="true"/>
     <geom name="floor" size="0 0 0.05" type="plane" material="groundplane"/>
 
-    <body name="work_table" pos="-0.35 0 0">
+    <body name="work_table" pos="-0.47 0 0">
       <geom name="work_table_geom" type="box" size="0.3 0.4 0.02" pos="0 0 0.02" rgba="0.8 0.8 0.8 1" friction="0.8 0.005 0.0001"/>
     </body>
 
     <!-- 1. Thin curvy red wire (20 vertices, S-curve) -->
-    <body name="wire_root" pos="-0.35 -0.22 0.043">
+    <body name="wire_root" pos="-0.47 -0.22 0.043">
       <freejoint name="wire_root_free"/>
       <composite prefix="w0_" type="cable"
                  curve="s"
@@ -72,7 +72,7 @@
     </body>
 
     <!-- 2. Thicker curvy blue cable (20 vertices, wide wave) -->
-    <body name="rope0_root" pos="-0.35 0.22 0.047">
+    <body name="rope0_root" pos="-0.47 0.22 0.047">
       <freejoint name="rope0_root_free"/>
       <composite prefix="c0_" type="cable"
                  curve="s"
@@ -114,7 +114,7 @@
     </body>
 
     <!-- 3. Medium green cable (20 vertices, gentle double-curve) -->
-    <body name="wire1_root" pos="-0.35 0.0 0.045">
+    <body name="wire1_root" pos="-0.47 0.0 0.045">
       <freejoint name="wire1_root_free"/>
       <composite prefix="w1_" type="cable"
                  curve="s"
@@ -157,7 +157,7 @@
     </body>
 
     <!-- 4. Thin-medium orange wire (20 vertices, smooth U-arc along Y) -->
-    <body name="wire2_root" pos="-0.22 -0.05 0.044" quat="0.707 0 0 0.707">
+    <body name="wire2_root" pos="-0.34 -0.05 0.044" quat="0.707 0 0 0.707">
       <freejoint name="wire2_root_free"/>
       <composite prefix="w2_" type="cable"
                  curve="s"

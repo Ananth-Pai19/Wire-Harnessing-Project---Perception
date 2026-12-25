@@ -341,7 +341,7 @@
 
     <link name="d405_optical_frame"/>
     <joint name="d405_optical_joint" type="fixed">
-        <origin xyz="0 0 0.012" rpy="0 3.14159 -1.57079"/>
+        <origin xyz="0 0 0.012" rpy="0 0 1.5707963"/>
         <parent link="d405_mount"/>
         <child link="d405_optical_frame"/>
     </joint>

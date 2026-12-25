@@ -120,6 +120,9 @@
 
   <contact>
     <exclude body1="base_link" body2="link1"/>
+    <exclude body1="link5" body2="link7"/>
+    <exclude body1="link6" body2="gripper_link1"/>
+    <exclude body1="link6" body2="gripper_link2"/>
   </contact>
   
   <equality>

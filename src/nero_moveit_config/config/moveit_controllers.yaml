@@ -1,5 +1,3 @@
-# MoveIt uses this configuration for controller management
-
 moveit_controller_manager: moveit_simple_controller_manager/MoveItSimpleControllerManager
 
 moveit_simple_controller_manager:
@@ -19,9 +17,7 @@ moveit_simple_controller_manager:
       - joint6
       - joint7
 
-  trajectory_execution:
-    allowed_execution_duration_scaling: 5.0
-    allowed_goal_duration_margin: 10.0
-    allowed_start_tolerance: 0.05
-
-  
+trajectory_execution:
+  allowed_execution_duration_scaling: 20.0
+  allowed_goal_duration_margin: 20.0
+  allowed_start_tolerance: 0.05

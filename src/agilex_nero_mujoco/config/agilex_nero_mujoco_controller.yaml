@@ -38,6 +38,7 @@ joint_state_broadcaster:
 
 arm_controller:
   ros__parameters:
+    allow_nonzero_velocity_at_trajectory_end: true
     joints:
       - joint1
       - joint2

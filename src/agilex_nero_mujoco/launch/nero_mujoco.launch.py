@@ -68,6 +68,9 @@ def generate_launch_description():
             config_file,
             {'mujoco_model_path': mujoco_model_file},
             {'use_sim_time': True},
+            {
+                "mujoco_plugins.mujoco_camera_plugin.d405.frame_name": "d405_optical_frame",
+            },
         ],
     )
 
